@@ -164,8 +164,8 @@ footer div{max-width:1180px;margin:auto;display:flex;flex-wrap:wrap;gap:10px 40p
   <div class="lema">
     <h1>Un código y ya estás jugando</h1>
     <p>Este launcher vive dentro de tu Minecraft. Canjea el código de tu sesión, pulsa JUGAR y los mods se instalan y se actualizan solos.</p>
-    <a class="boton" href="https://github.com/piruchraul-max/launcher-modpacks/releases/latest/download/launcher.jar"><svg width="28" height="28" aria-hidden="true"><use href="#bajar"/></svg>Descargar</a>
-    <p class="nota">Gratis para Windows, con Minecraft 1.21.1 y Fabric<span id="version"></span></p>
+    <a class="boton" href="Launcher.exe" download><svg width="28" height="28" aria-hidden="true"><use href="#bajar"/></svg>Descargar</a>
+    <p class="nota">Gratis para Windows. Instala Fabric para Minecraft 1.21.1 si te falta<span id="version"></span></p>
   </div>
   <div class="mundos" role="group" aria-label="Mundo de la página">
     <span>Elige un mundo</span>
@@ -183,8 +183,8 @@ footer div{max-width:1180px;margin:auto;display:flex;flex-wrap:wrap;gap:10px 40p
   <div>
     <h2>Instálalo en cuatro pasos</h2>
     <ol>
-      <li style="--n:0"><canvas data-item="tela" width="12" height="12" aria-hidden="true"></canvas><h3>Pon Fabric</h3><p>Instala <a href="https://fabricmc.net/use/installer/">Fabric</a> para Minecraft 1.21.1. Si ya lo tienes, salta este paso.</p></li>
-      <li style="--n:1"><canvas data-item="cofre" width="12" height="12" aria-hidden="true"></canvas><h3>Mueve el jar a mods</h3><p>Descarga <code>launcher.jar</code> y, con Minecraft cerrado, ponlo en <code>.minecraft\mods</code>.</p></li>
+      <li style="--n:0"><canvas data-item="tela" width="12" height="12" aria-hidden="true"></canvas><h3>Abre el instalador</h3><p>Cierra Minecraft, descarga <code>Launcher.exe</code> y ábrelo.</p></li>
+      <li style="--n:1"><canvas data-item="cofre" width="12" height="12" aria-hidden="true"></canvas><h3>Pulsa INSTALAR</h3><p>Pone Fabric y el launcher en su sitio. Si ya tienes algo, solo añade lo que falte.</p></li>
       <li style="--n:2"><canvas data-item="llave" width="12" height="12" aria-hidden="true"></canvas><h3>Canjea tu código</h3><p>Abre Minecraft con el perfil de Fabric, entra en Código y escribe el que te dieron.</p></li>
       <li style="--n:3"><canvas data-item="pico" width="12" height="12" aria-hidden="true"></canvas><h3>Pulsa JUGAR</h3><p>El juego se cierra y se abre con tu sesión. La primera vez puede tardar unos minutos.</p></li>
     </ol>
@@ -234,15 +234,17 @@ footer div{max-width:1180px;margin:auto;display:flex;flex-wrap:wrap;gap:10px 40p
   <div class="dudas">
     <div>
       <h2>Dudas frecuentes</h2>
-      <p>¿Listo para entrar? Es un solo archivo: descárgalo y ponlo en tu carpeta de mods.</p>
-      <a class="boton" href="https://github.com/piruchraul-max/launcher-modpacks/releases/latest/download/launcher.jar"><svg width="28" height="28" aria-hidden="true"><use href="#bajar"/></svg>Descargar</a>
+      <p>¿Listo para entrar? Es un solo archivo: descárgalo, ábrelo y pulsa INSTALAR.</p>
+      <a class="boton" href="Launcher.exe" download><svg width="28" height="28" aria-hidden="true"><use href="#bajar"/></svg>Descargar</a>
     </div>
     <div class="lista">
       <details open><summary>¿Dónde consigo un código?</summary><p>Te lo da quien organiza la sesión a la que quieres entrar. Sin código, el launcher se instala, pero no abre ninguna.</p></details>
-      <details><summary>Me sale «Actualización obligatoria»</summary><p>Hay una versión nueva del launcher. Pulsa ACTUALIZAR: el juego se cierra y se abre solo. Si falla, revisa tu internet y pulsa REINTENTAR, o cierra Minecraft, descarga el jar otra vez y cambia el viejo por el nuevo.</p></details>
+      <details><summary>Me sale «Actualización obligatoria»</summary><p>Hay una versión nueva del launcher. Pulsa ACTUALIZAR: el juego se cierra y se abre solo. Si falla, revisa tu internet y pulsa REINTENTAR, o cierra Minecraft, descarga <a href="https://github.com/piruchraul-max/launcher-modpacks/releases/latest/download/launcher.jar">launcher.jar</a> y cambia el viejo por el nuevo en <code>mods</code>.</p></details>
       <details><summary>¿Se borran mis mundos o mis otros mods?</summary><p>No. Cada sesión tiene su carpeta dentro de <code>.minecraft\instancias</code>, aparte de lo tuyo.</p></details>
+      <details><summary>Windows dice que protegió mi PC</summary><p>Sale porque el instalador no tiene firma digital de pago. Si lo descargaste de esta página, pulsa Más información y luego Ejecutar de todas formas. Si prefieres no usarlo, instálalo a mano.</p></details>
+      <details><summary>¿Puedo instalarlo a mano?</summary><p>Sí. Instala <a href="https://fabricmc.net/use/installer/">Fabric</a> para Minecraft 1.21.1, descarga <a href="https://github.com/piruchraul-max/launcher-modpacks/releases/latest/download/launcher.jar">launcher.jar</a> y, con Minecraft cerrado, ponlo en la carpeta <code>mods</code>.</p></details>
       <details><summary>¿Dónde está la carpeta mods?</summary><p>Pulsa Windows + R, escribe <code>%appdata%\.minecraft</code> y pulsa Enter. Si dentro no hay una carpeta <code>mods</code>, créala con ese nombre. Si no aparece <code>.minecraft</code>, abre Minecraft una vez y ciérralo.</p></details>
-      <details><summary>Ya tenía el launcher, ¿qué hago con el viejo?</summary><p>Quítalo de <code>mods</code> antes de poner el nuevo, aunque tenga otro nombre. Solo debe haber uno.</p></details>
+      <details><summary>Ya tenía el launcher, ¿qué hago con el viejo?</summary><p>Nada: el instalador lo detecta y lo deja, y se actualiza solo al abrir Minecraft. Si lo cambias a mano, quita el viejo de <code>mods</code>: solo debe haber uno.</p></details>
     </div>
   </div>
 </section>
